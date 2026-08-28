@@ -1,0 +1,49 @@
+.image {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+body {
+    margin: 0;
+    background: white;
+}
+
+.gojo-container {
+    position: relative;
+    width: 500px;
+    margin: 0 auto;
+}
+
+.gojo {
+    width: 100%;
+    display: block;
+}
+
+.purple {
+    position: absolute;
+    width: 150px;
+    left: 45%;
+    top: 60%;
+    
+    z-index: 2;
+
+    animation: wheelSpin 1s linear infinite;
+    
+    transition: width 0.3s ease;
+}
+
+.purple:hover {
+    width: 250px;
+}
+
+@keyframes wheelSpin {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
